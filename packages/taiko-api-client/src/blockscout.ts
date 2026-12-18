@@ -7,7 +7,7 @@ export interface BlockscoutSearchResult {
 
 export interface BlockscoutSearchItem {
   type: "address" | "token" | "transaction" | "block" | "contract";
-  address?: string;
+  address_hash?: string;
   name?: string;
   symbol?: string;
   token_type?: string;
@@ -32,12 +32,12 @@ export interface BlockscoutSmartContract {
 }
 
 export interface BlockscoutToken {
-  address: string;
+  address_hash: string;
   name: string;
   symbol: string;
   type: string;
   decimals: string;
-  holders: string;
+  holders_count: string;
 }
 
 export interface BlockscoutTokensResponse {

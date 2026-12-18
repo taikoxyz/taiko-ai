@@ -292,7 +292,7 @@ export function registerReadTools(server: McpServer): void {
       try {
         const candidates = await blockscout.getTokens(network as TaikoNetwork, { type: "ERC-20" });
         for (const item of candidates.items) {
-          if (!item.symbol || !item.address) continue;
+          if (!item.symbol || !item.address_hash) continue;
           const symbol = item.symbol.toUpperCase();
           if (symbol !== "TAIKO" && symbol !== "USDC" && symbol !== "WETH") continue;
 
@@ -301,7 +301,7 @@ export function registerReadTools(server: McpServer): void {
             name: item.name ?? symbol,
             type: "ERC20",
             l1Address: l1BySymbol[symbol] ?? null,
-            l2Address: item.address,
+            l2Address: item.address_hash,
           });
         }
       } catch {
