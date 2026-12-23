@@ -345,12 +345,14 @@ export function registerTaikoTools(
               count: results.items.length,
               results: results.items.slice(0, 10).map((item) => ({
                 type: item.type,
-                address: item.address,
+                address: item.address_hash,
                 name: item.name,
                 symbol: item.symbol,
                 tokenType: item.token_type,
                 isVerified: item.is_smart_contract_verified,
-                explorerUrl: item.address ? `${NETWORKS[network].taikoscanExplorer}/address/${item.address}` : null,
+                explorerUrl: item.address_hash
+                  ? `${NETWORKS[network].taikoscanExplorer}/address/${item.address_hash}`
+                  : null,
               })),
             }),
           },

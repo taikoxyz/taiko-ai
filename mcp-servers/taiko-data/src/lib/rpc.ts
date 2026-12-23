@@ -38,7 +38,13 @@ export interface L1OriginInfo {
   isForcedInclusion?: boolean;
 }
 
+type RawL1Origin = Omit<L1OriginInfo, "blockID"> & { blockID?: string; blockId?: string };
+
 /** Get the current L1 origin block info anchored in the latest L2 block */
 export async function getHeadL1Origin(network: Network): Promise<L1OriginInfo> {
-  return taikoRpcCall<L1OriginInfo>(network, "taiko_headL1Origin", []);
+  // taiko-geth names the field blockID, alethia-reth names it blockId.
+  const { blockID, blockId, ...origin } = await taikoRpcCall<RawL1Origin>(network, "taiko_headL1Origin", []);
+  const id = blockID ?? blockId;
+  if (!id) throw new Error("taiko_headL1Origin returned no block ID");
+  return { ...origin, blockID: id };
 }
