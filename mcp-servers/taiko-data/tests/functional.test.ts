@@ -36,9 +36,9 @@ describe("RPC tools (no API key needed)", () => {
     expect(block!.gasLimit).toBeGreaterThan(0n);
   }, 15_000);
 
-  it("get_balance returns non-zero for GOLDEN_TOUCH_ADDRESS", async () => {
+  it("get_balance returns non-zero for the bridge", async () => {
     const provider = getProvider("mainnet");
-    const balance = await provider.getBalance(GOLDEN_TOUCH);
+    const balance = await provider.getBalance(BRIDGE);
     expect(balance).toBeGreaterThan(0n);
   }, 15_000);
 
