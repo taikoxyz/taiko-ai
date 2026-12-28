@@ -1,6 +1,6 @@
 {
   "name": "taiko",
-  "description": "Official Taiko AI agents — deploy smart contracts, run nodes, make private ETH transfers, and build x402 payment APIs on Taiko networks.",
+  "description": "Official Taiko AI agents — deploy smart contracts, run nodes, and make private ETH transfers on Taiko networks.",
   "version": "1.5.0",
   "author": {
     "name": "Taiko"
@@ -19,9 +19,6 @@
     "docker",
     "infrastructure",
     "privacy",
-    "zero-knowledge",
-    "x402",
-    "payments",
-    "usdc"
+    "zero-knowledge"
   ]
 }
