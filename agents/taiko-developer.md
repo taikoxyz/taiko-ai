@@ -6,7 +6,7 @@ description: >
   "Hoodi", "L2 deployment", "bridge contract", "cross-chain", "forge deploy",
   "verify contract", "TaikoToken", "Taikoscan", "L1 to L2", "L2 to L1". Use
   proactively after writing Solidity code or when deploying, verifying, or bridging
-  on Taiko. For x402 payment APIs on Taiko, use the taiko-x402 agent.
+  on Taiko.
 tools: Read, Write, Edit, Bash, Glob, Grep
 mcpServers:
   - taiko-data        # balance checks, gas price, tx lookup, token history

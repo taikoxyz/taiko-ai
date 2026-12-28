@@ -1,6 +1,6 @@
 ---
 name: taiko
-description: Deploy, test, and interact with smart contracts on Taiko networks (Type-1 ZK-EVM rollup on Ethereum). Use when "Taiko", "Hoodi", "L2 deployment", "bridge", "forge", or "Taikoscan" is mentioned. For x402 payment APIs use the taiko-x402 skill instead.
+description: Deploy, test, and interact with smart contracts on Taiko networks (Type-1 ZK-EVM rollup on Ethereum). Use when "Taiko", "Hoodi", "L2 deployment", "bridge", "forge", or "Taikoscan" is mentioned.
 ---
 
 # Taiko Development
@@ -121,10 +121,6 @@ cast send <TO> "functionName(args)" --rpc-url $TAIKO_RPC --private-key $PRIVATE_
 
 **Hoodi:** Get test ETH from L1 faucets (see [Networks Reference](./references/networks.md#hoodi-faucets-ethereum-hoodi-l1)), then bridge via https://bridge.hoodi.taiko.xyz
 
-## x402 Payments
-
-Taiko runs live x402 facilitators for HTTP-native USDC payments on Mainnet and Hoodi. For building payment-protected APIs or AI agent clients, use the dedicated **[taiko-x402 skill](../taiko-x402/SKILL.md)** — it covers seller middleware, buyer client setup, and full facilitator configuration.
-
 ## Troubleshooting
 
 | Issue | Solution |
@@ -154,7 +150,6 @@ All commands return: `{ schema_version, command, status, network, data, errors, 
 ## Related Skills
 
 - **Node setup & L1 requirements:** [taiko-node skill](../taiko-node/SKILL.md)
-- **x402 HTTP payments:** [taiko-x402 skill](../taiko-x402/SKILL.md)
 - **Private ETH transfers:** [taiko-shadow skill](../taiko-shadow/SKILL.md)
 
 ## Resources
