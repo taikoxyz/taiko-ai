@@ -49,5 +49,8 @@
       },
       "category": "privacy"
     }
-  ]
+  ],
+  "renames": {
+    "taiko-x402": null
+  }
 }
